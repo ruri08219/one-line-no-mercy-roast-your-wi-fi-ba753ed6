@@ -2,12 +2,17 @@
 """Write the chosen one-line Wi-Fi roast to /output/entry.txt.
 
 Deterministic, stdlib-only, no network, no randomness, no time dependence.
+
+Revised entry (reviser pass): "never visits" became "never comes home",
+tightening the sibling-rivalry frame — the golden child who never comes
+home against the dropout brother who shows up. The punchline still lands
+on the last word: "drunk."
 """
 
 import os
 
 ENTRY = (
-    "My 5GHz is the golden child who never visits, and 2.4GHz is the "
+    "My 5GHz is the golden child who never comes home, and 2.4GHz is the "
     "dropout brother who shows up late, slow, and drunk."
 )
 
